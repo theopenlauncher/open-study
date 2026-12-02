@@ -44,6 +44,8 @@ enum PrefKey {
     static let onboardingCompleted = "onboardingCompleted"
     /// First name from onboarding, used for the Home greeting.
     static let userName = "userName"
+    /// Shows the live countdown in the system menu bar while a session is active.
+    static let showMenuBarTimer = "showMenuBarTimer"
 
     static func registerDefaults() {
         UserDefaults.standard.register(defaults: [
@@ -51,7 +53,7 @@ enum PrefKey {
             // Breaks wait for the user by default: a prompt offers to start them (DESIGN.md §13).
             autoStartBreaks: false, autoStartFocus: false, playSound: true, timerSound: "Glass", notificationsEnabled: true,
             dailyGoalMinutes: 120, appearance: "system", sidebarVisible: true,
-            analyticsEnabled: true,
+            analyticsEnabled: true, showMenuBarTimer: true,
         ])
     }
 }

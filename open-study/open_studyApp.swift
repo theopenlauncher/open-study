@@ -65,6 +65,8 @@ struct open_studyApp: App {
         .windowResizability(.contentMinSize)
         .commands { AppCommands(router: router, engine: engine) }
 
+        MenuBarTimerScene(engine: engine, router: router)
+
         WindowGroup("Document", id: "pdf", for: UUID.self) { $documentID in
             if case .success(let container) = container, let documentID {
                 PDFReaderWindow(documentID: documentID)

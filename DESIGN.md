@@ -332,6 +332,7 @@ Examples:
 - Timer ring: 2pt track `border`, 4pt progress `ink`, phase label above (`label`), time in `displayXL` (focus mode) or `numeral` (block).
 - Phase colours are *not* used; phase is communicated by label and a small dot (focus = ink, break = success).
 - Top-strip pill when running: capsule `raised` + border, dot + `mm:ss` monospaced + phase; click → Focus.
+- Menu bar item while a session is active (on by default; Settings → Focus timer → "Show timer in the menu bar"): SF Symbol (`timer` focus, `cup.and.saucer` break, `pause.circle` paused) + `mm:ss` monospaced. Its menu shows the phase and task, then Pause/Resume · Reset · Skip to Next Phase · Open Focus Mode · Show Open Study. When a phase ends and waits for the user, it switches to a `bell` and offers the same choices as the alert.
 - When a phase ends the chosen alert sound plays (a built-in macOS sound picked in Settings, default Glass). Unless "start automatically" is on for the next phase, a native alert asks what to do: after focus — "Focus session complete" · **Start 5-min Break** (default) · Skip Break · Later; after a break — "Break's over" · **Start Session 2** (default) · Later. The Dock icon bounces once if the app is in the background. Breaks no longer start automatically by default.
 - Focus mode: the card is mostly empty `surface`. Centre: timer; under it the current task (`title`) and subject chip; one row of controls (start/pause primary, reset, skip as ghost). Nothing else.
 
