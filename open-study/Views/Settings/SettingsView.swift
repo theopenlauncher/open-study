@@ -20,6 +20,7 @@ struct SettingsView: View {
     @AppStorage(PrefKey.longBreakEvery) private var longEvery = 4
     @AppStorage(PrefKey.autoStartBreaks) private var autoBreaks = false
     @AppStorage(PrefKey.autoStartFocus) private var autoFocus = false
+    @AppStorage(PrefKey.showMenuBarTimer) private var showMenuBarTimer = true
     @AppStorage(PrefKey.playSound) private var playSound = true
     @AppStorage(PrefKey.timerSound) private var timerSound = "Glass"
     @AppStorage(PrefKey.notificationsEnabled) private var notifications = true
@@ -61,6 +62,7 @@ struct SettingsView: View {
                 Toggle("Start next focus session automatically", isOn: $autoFocus)
                 Text("When these are off, Open Study asks before starting the next phase.")
                     .font(Typo.callout).foregroundStyle(Theme.textTertiary)
+                Toggle("Show timer in the menu bar", isOn: $showMenuBarTimer)
                 if engine.isActive {
                     Text("New durations apply when the current session ends or is reset.")
                         .font(Typo.callout).foregroundStyle(Theme.textTertiary)
